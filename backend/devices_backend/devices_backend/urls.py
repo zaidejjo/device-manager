@@ -1,0 +1,9 @@
+from devices.api import api
+from devices.models import Device, Location
+from django.contrib import admin
+from django.urls import path
+
+urlpatterns = [
+    path("admin/", admin.site.urls),
+    path("api/", api.urls),
+]
